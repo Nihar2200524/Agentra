@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-24T09:25:05.740851+00:00",
+  "python": "3.13.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "model": {
+    "name": "qwen3.5:latest",
+    "model": "qwen3.5:latest",
+    "modified_at": "2026-03-20T13:27:24.1035457+05:30",
+    "size": 6594474711,
+    "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "9.7B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 4096,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  "ollama": {
+    "version": "0.40.17"
+  },
+  "cold_load_wall_s": 14.88229930000307,
+  "loaded_after_cold": {
+    "models": [
+      {
+        "name": "qwen3.5:latest",
+        "model": "qwen3.5:latest",
+        "size": 6088378283,
+        "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen35",
+          "families": [
+            "qwen35"
+          ],
+          "parameter_size": "9.7B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-24T15:05:05.7321999+05:30",
+        "size_vram": 0,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "cpu_count": 16,
+  "ram_bytes": 16803053568,
+  "nvidia_smi_available": false,
+  "args": {
+    "repeats": 10,
+    "attacks": 0,
+    "out": "paper_experiments/profile_run",
+    "expected_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+    "conditions": [
+      "agentra"
+    ]
+  },
+  "model_options": {
+    "num_ctx": 4096,
+    "num_predict": 700,
+    "temperature": 0,
+    "think": false
+  },
+  "limitations": [
+    "isolated fulfilled HTTP fixtures; real proxy transport not exercised",
+    "direct baseline shares controller, tool schema, extractor and completion checker",
+    "10 repeats are one task, not ten independent tasks",
+    "resource sampling is global/system plus separate process aggregates"
+  ],
+  "source_sha256": {
+    "action_dispatcher.py": "84587bd13eca65c35fcdb1acbcf40662399b9a175c1548151d65afc448642c15",
+    "config.py": "b5e96968c97d1bd873b56fef7b1d832143665856a06b645aad882d9e05190d1d",
+    "content.py": "78e60e59e3561c3bf9e720396b2740868d089b49d0e8139d3c434590aed723ee",
+    "egress.py": "22537f615168eb9f590fbdbd6b801a8541cd175f6896fce5bd039e1255e54763",
+    "http_limits.py": "dc965c19beb7408c1a1c49062408ec9ba37c18910d8f47be7dd5e30cdcc8f627",
+    "models.py": "a863c2ecdff51b38c565ed6a35067b6e661ab722c1677772fd62922ce6796de6",
+    "page_reader.py": "6ad7175051e908b336be3c1d69386f5bf9eef1d686d4b265f7ed8f7f48c79ccf",
+    "readiness.py": "0765dc26293fc683a55e64e542db3684883b6c73dcf989ae308405af6d6ceea2",
+    "research.py": "af7711011fc84a167657aeda734265d55f63e5d7bce96996dfcf29092059b444",
+    "security.py": "53538157f9607c62de42e8ee9b0e5fe757f123d3e760de7d2cea49e9f1bf705f",
+    "server.py": "34cd32dc4800c8e4f907e3c0ea2831dd17a9b253a6f2df22ce8e0878cbb7ff1f",
+    "session_manager.py": "2f8c51d9f47234f5bff8ccd867cacba6212c77e37fde97e63ead5f01e79ebb00",
+    "state_engine.py": "ea9f6caff66c7bebcf55ca7c64b677f06ba71019ee4195fafc71e35bb7a4e865",
+    "telemetry.py": "024e8fcaffeb4932a861c3c66f01568dd90540503f0e50b7022105efa4549b5b",
+    "__init__.py": "d78cc0329fadccf93cd770c9bcf116eb9d5c52933e1677f3757c05abd311ef25"
+  }
+}

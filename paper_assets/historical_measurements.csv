@@ -1,0 +1,4 @@
+workers,capture_s,action_s,html_tokens,state_tokens,rss_bytes,cumulative_cpu_s
+1,0.372,0.491,847,2435,422297600,3.219
+2,0.732,0.892,847,2435,754708480,5.578
+3,0.639,0.85,847,2435,1088614400,8.094

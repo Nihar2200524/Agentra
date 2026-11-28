@@ -1,0 +1,2 @@
+Matplotlib 3.10.7
+Historical data source: VALIDATION.md

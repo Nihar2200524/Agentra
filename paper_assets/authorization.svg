@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="670" viewBox="0 0 880 670" role="img"><title>4. Authorization protocol branches</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#0f172a">4. Authorization protocol branches</text>
+<path d="M440.0,120 V160.0 H210.0 V200" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M440.0,120 V160.0 H670.0 V200" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M210.0,270 V310.0 H210.0 V350" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M670.0,270 V310.0 H670.0 V350" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M210.0,420 V470.0 H440.0 V520" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M670.0,420 V470.0 H440.0 V520" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="300" y="60" width="280" height="60" rx="5" fill="white" stroke="#334155"/>
+<text x="440.0" y="95.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Tenant-authenticated request</text>
+<rect x="60" y="200" width="300" height="70" rx="5" fill="white" stroke="#334155"/>
+<text x="210.0" y="231.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">General action: store exact proposal +</text>
+<text x="210.0" y="249.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">expiry</text>
+<rect x="520" y="200" width="300" height="70" rx="5" fill="white" stroke="#334155"/>
+<text x="670.0" y="231.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Research task: validate separate</text>
+<text x="670.0" y="249.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">approver credential</text>
+<rect x="60" y="350" width="300" height="70" rx="5" fill="white" stroke="#334155"/>
+<text x="210.0" y="381.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Separate approver reviews and consumes</text>
+<text x="210.0" y="399.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">stored proposal</text>
+<rect x="520" y="350" width="300" height="70" rx="5" fill="white" stroke="#334155"/>
+<text x="670.0" y="381.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Task grant: bounded public navigation</text>
+<text x="670.0" y="399.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">and reads</text>
+<rect x="300" y="520" width="280" height="70" rx="5" fill="white" stroke="#334155"/>
+<text x="440.0" y="551.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Shared dispatcher: approved</text>
+<text x="440.0" y="569.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">execution; URL/reference policy</text>
+<text x="20" y="634" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Credential possession is not proof of human review. A research grant does not authorize general clicks or</text>
+<text x="20" y="650" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">forms.</text>
+</svg>

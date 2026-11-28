@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="710" viewBox="0 0 880 710" role="img"><title>2. Agentra system architecture</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#0f172a">2. Agentra system architecture</text>
+<path d="M420.0,125 V152.5 H420.0 V180" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M540,212.5 H570.0 V212.5 H600" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M720.0,180 V152.5 H720.0 V125" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M420.0,245 V277.5 H420.0 V310" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M720.0,245 L540,342.5" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M300,342.5 H280.0 V342.5 H260" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M420.0,375 V407.5 H420.0 V440" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M300,342.5 L140.0,440" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M540,472.5 H570.0 V472.5 H600" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M720.0,505 V537.5 H720.0 V570" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="300" y="60" width="240" height="65" rx="5" fill="white" stroke="#334155"/>
+<text x="420.0" y="88.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Operator / client /</text>
+<text x="420.0" y="106.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">presentation UI</text>
+<rect x="300" y="180" width="240" height="65" rx="5" fill="white" stroke="#334155"/>
+<text x="420.0" y="208.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Body limiter + API ownership /</text>
+<text x="420.0" y="226.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">authorization</text>
+<rect x="600" y="180" width="240" height="65" rx="5" fill="white" stroke="#334155"/>
+<text x="720.0" y="217.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Bounded research controller</text>
+<rect x="600" y="60" width="240" height="65" rx="5" fill="white" stroke="#334155"/>
+<text x="720.0" y="97.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Trusted host Ollama</text>
+<rect x="300" y="310" width="240" height="65" rx="5" fill="white" stroke="#334155"/>
+<text x="420.0" y="347.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Session manager + dispatcher</text>
+<rect x="20" y="310" width="240" height="65" rx="5" fill="white" stroke="#334155"/>
+<text x="140.0" y="347.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">State engine / page reader</text>
+<rect x="300" y="440" width="240" height="65" rx="5" fill="white" stroke="#334155"/>
+<text x="420.0" y="477.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Per-session Chromium + profile</text>
+<rect x="600" y="440" width="240" height="65" rx="5" fill="white" stroke="#334155"/>
+<text x="720.0" y="477.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Authenticated egress proxy</text>
+<rect x="600" y="570" width="240" height="65" rx="5" fill="white" stroke="#334155"/>
+<text x="720.0" y="607.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">UNTRUSTED public web</text>
+<rect x="20" y="440" width="240" height="65" rx="5" fill="white" stroke="#334155"/>
+<text x="140.0" y="477.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Metrics and audit events</text>
+<text x="20" y="674" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Control and observation responses return along their request paths. Ollama traffic is outside browser egress</text>
+<text x="20" y="690" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">policy.</text>
+</svg>

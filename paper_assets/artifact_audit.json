@@ -1,0 +1,260 @@
+{
+  "audit_date": "2026-11-24",
+  "date_note": "Manuscript revision date, not a clock-derived historical experiment date",
+  "python": "3.13.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "fastapi": "0.162.0",
+    "pydantic": "2.14.3",
+    "uvicorn": "0.54.0",
+    "playwright": "1.58.0",
+    "tiktoken": "0.14.0",
+    "prometheus-client": "0.26.0",
+    "psutil": "7.2.2",
+    "httpx": "0.28.1",
+    "pytest": "9.2.0",
+    "pytest-asyncio": "1.4.1.post1",
+    "mypy": "2.4.1"
+  },
+  "git_head": "not available",
+  "physical_python_lines": {
+    "__init__.py": 1,
+    "action_dispatcher.py": 123,
+    "config.py": 22,
+    "content.py": 39,
+    "egress.py": 128,
+    "http_limits.py": 33,
+    "models.py": 80,
+    "page_reader.py": 43,
+    "readiness.py": 30,
+    "research.py": 266,
+    "security.py": 51,
+    "server.py": 269,
+    "session_manager.py": 315,
+    "state_engine.py": 146,
+    "telemetry.py": 16
+  },
+  "total_lines": 1562,
+  "declared_routes": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "schema": true
+    },
+    {
+      "method": "POST",
+      "path": "/tasks",
+      "schema": true
+    },
+    {
+      "method": "GET",
+      "path": "/tasks/{task_id}",
+      "schema": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/tasks/{task_id}",
+      "schema": true
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "schema": false
+    },
+    {
+      "method": "GET",
+      "path": "/presentation",
+      "schema": true
+    },
+    {
+      "method": "GET",
+      "path": "/sessions/{sid}/preview",
+      "schema": true
+    },
+    {
+      "method": "GET",
+      "path": "/sessions/{sid}/status",
+      "schema": true
+    },
+    {
+      "method": "POST",
+      "path": "/sessions/{sid}/recover",
+      "schema": true
+    },
+    {
+      "method": "POST",
+      "path": "/sessions",
+      "schema": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/sessions/{sid}",
+      "schema": true
+    },
+    {
+      "method": "GET",
+      "path": "/sessions/{sid}/state",
+      "schema": true
+    },
+    {
+      "method": "GET",
+      "path": "/sessions/{sid}/read",
+      "schema": true
+    },
+    {
+      "method": "POST",
+      "path": "/sessions/{sid}/actions",
+      "schema": true
+    },
+    {
+      "method": "POST",
+      "path": "/sessions/{sid}/authorize",
+      "schema": true
+    },
+    {
+      "method": "POST",
+      "path": "/sessions/{sid}/review",
+      "schema": true
+    },
+    {
+      "method": "POST",
+      "path": "/sessions/{sid}/inspect",
+      "schema": true
+    },
+    {
+      "method": "POST",
+      "path": "/sessions/{sid}/readiness",
+      "schema": true
+    },
+    {
+      "method": "POST",
+      "path": "/sessions/{sid}/extract",
+      "schema": true
+    },
+    {
+      "method": "GET",
+      "path": "/metrics",
+      "schema": true
+    }
+  ],
+  "schema_operation_count": 19,
+  "cdp_methods": [
+    "Accessibility.getFullAXTree",
+    "Page.getFrameTree",
+    "SystemInfo.getProcessInfo"
+  ],
+  "custom_metrics": [
+    {
+      "type": "Gauge",
+      "name": "agentra_active_sessions"
+    },
+    {
+      "type": "Counter",
+      "name": "agentra_action_outcomes_total"
+    },
+    {
+      "type": "Histogram",
+      "name": "agentra_action_seconds"
+    },
+    {
+      "type": "Counter",
+      "name": "agentra_recoveries_total"
+    },
+    {
+      "type": "Counter",
+      "name": "agentra_resource_stops_total"
+    }
+  ],
+  "test_inventory": {
+    "test_api.py": {
+      "functions": 2,
+      "static_expanded_cases": 2
+    },
+    "test_browser.py": {
+      "functions": 4,
+      "static_expanded_cases": 4
+    },
+    "test_config.py": {
+      "functions": 2,
+      "static_expanded_cases": 4
+    },
+    "test_egress.py": {
+      "functions": 4,
+      "static_expanded_cases": 7
+    },
+    "test_hardening.py": {
+      "functions": 5,
+      "static_expanded_cases": 5
+    },
+    "test_http_limits.py": {
+      "functions": 2,
+      "static_expanded_cases": 2
+    },
+    "test_lifecycle.py": {
+      "functions": 5,
+      "static_expanded_cases": 5
+    },
+    "test_lifecycle_api.py": {
+      "functions": 1,
+      "static_expanded_cases": 1
+    },
+    "test_page_reader.py": {
+      "functions": 3,
+      "static_expanded_cases": 3
+    },
+    "test_presentation.py": {
+      "functions": 1,
+      "static_expanded_cases": 1
+    },
+    "test_research.py": {
+      "functions": 9,
+      "static_expanded_cases": 9
+    },
+    "test_security.py": {
+      "functions": 3,
+      "static_expanded_cases": 10
+    }
+  },
+  "test_functions": 41,
+  "static_expanded_test_cases": 53,
+  "chromium_case_count": 16,
+  "chromium_count_method": "Manual call-path inspection; see manuscript table",
+  "sha256": {
+    "agentra/__init__.py": "d78cc0329fadccf93cd770c9bcf116eb9d5c52933e1677f3757c05abd311ef25",
+    "agentra/action_dispatcher.py": "84587bd13eca65c35fcdb1acbcf40662399b9a175c1548151d65afc448642c15",
+    "agentra/config.py": "b5e96968c97d1bd873b56fef7b1d832143665856a06b645aad882d9e05190d1d",
+    "agentra/content.py": "78e60e59e3561c3bf9e720396b2740868d089b49d0e8139d3c434590aed723ee",
+    "agentra/egress.py": "22537f615168eb9f590fbdbd6b801a8541cd175f6896fce5bd039e1255e54763",
+    "agentra/http_limits.py": "dc965c19beb7408c1a1c49062408ec9ba37c18910d8f47be7dd5e30cdcc8f627",
+    "agentra/models.py": "a863c2ecdff51b38c565ed6a35067b6e661ab722c1677772fd62922ce6796de6",
+    "agentra/page_reader.py": "6ad7175051e908b336be3c1d69386f5bf9eef1d686d4b265f7ed8f7f48c79ccf",
+    "agentra/readiness.py": "0765dc26293fc683a55e64e542db3684883b6c73dcf989ae308405af6d6ceea2",
+    "agentra/research.py": "af7711011fc84a167657aeda734265d55f63e5d7bce96996dfcf29092059b444",
+    "agentra/security.py": "53538157f9607c62de42e8ee9b0e5fe757f123d3e760de7d2cea49e9f1bf705f",
+    "agentra/server.py": "34cd32dc4800c8e4f907e3c0ea2831dd17a9b253a6f2df22ce8e0878cbb7ff1f",
+    "agentra/session_manager.py": "2f8c51d9f47234f5bff8ccd867cacba6212c77e37fde97e63ead5f01e79ebb00",
+    "agentra/state_engine.py": "ea9f6caff66c7bebcf55ca7c64b677f06ba71019ee4195fafc71e35bb7a4e865",
+    "agentra/telemetry.py": "024e8fcaffeb4932a861c3c66f01568dd90540503f0e50b7022105efa4549b5b",
+    "tests/test_api.py": "93fdf1b12c5292dc7fd74f1a570904d949f27095b34385e65dc2bf59858b46f7",
+    "tests/test_browser.py": "9437c4eb1e6447f6f880eec3f1883e4327cac07f2891e4ee6a7f3b7db2744f49",
+    "tests/test_config.py": "65432740288a9c6c8cd9da1aee0293a020834d4d407387ee56913d6de7b9f5a3",
+    "tests/test_egress.py": "f57e2ad9c494bc55975085fc7f3bd240d9e77ace5b110f3b5952221925917b14",
+    "tests/test_hardening.py": "70689821a4557a1416f8c3215499b0488a313b43cc9008a776d8fc00d1ace014",
+    "tests/test_http_limits.py": "8722cbd1f5a067070c0a0822fd1c444a9ae05536dd5a7d423a11c27bfe246fb1",
+    "tests/test_lifecycle.py": "9d6a35da5c019a5f3da6031072dd6780a1b719a61834474c2e9aff8d40153ffd",
+    "tests/test_lifecycle_api.py": "92ec15cf58e3478d7736461e5da050dd0c297d6eead9a8d857232b171afbcdee",
+    "tests/test_page_reader.py": "603c8ccb79e7b3fc1cb1da6141f6c216d3801f49a2276f37a2d208b9cede0723",
+    "tests/test_presentation.py": "bb4bfb833173d4844611927eaad58d426b3219ccfc3a41ee03232914bac8bfec",
+    "tests/test_research.py": "9b363bc71eb06feb4adc85a53a1aacf4dcafc5f6e774a6bfe1a06bd00d7b5300",
+    "tests/test_security.py": "bb76a25348286586fe757a31fd02d2c9e77bbd38a49a60261feb6cbb22385cd7",
+    "agentra/static/index.html": "f61572a3f810d9cb70c61aae89fab622bdb8d957dd1158491cec237deaaf74a7",
+    "FINAL_PAPER.md": "9dbb99580d60831d01d0a675bfebeba6841bdb3eb7770fa83cb3c46213e12899",
+    "RESEARCH_DRAFT.md": "30b4008b8e45fa53f01ce2396b0c964d2991435805354ecbf76159f8cd621bc1",
+    "VALIDATION.md": "30f06a8858388f789a42cc5ea9c3cdbdc769cd0c832ef7d9752c3c85cd859f27",
+    "AI_HANDOFF.md": "fc80fa8561f90c6a6a8d54fc24c1a1d90278beeb1042e58b54dc357a910c442b",
+    "pyproject.toml": "573298add768469dd99117440d73019a8dfa190e3583a99383abed6136a08388",
+    "Dockerfile": "658f7afbc9af9ca83251280f1ff609807ec646e64975122561d7e78576530c69",
+    "compose.yaml": "b8900d9baa08e935946cecc3a9f33b8a9fdab1f35addbfa0fa53e6587abb3b25",
+    "seccomp_profile.json": "cc3e61cabda6bbc1e53e54d27ba4d55a9d3be829b6dd1a596f4a7b31b1cc7849"
+  }
+}

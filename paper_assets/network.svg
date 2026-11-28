@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="627" viewBox="0 0 800 627" role="img"><title>6. Browser network security path</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#0f172a">6. Browser network security path</text>
+<rect x="75" y="60" width="650" height="68" rx="5" fill="#fff7ed" stroke="#334155"/>
+<text x="400" y="85" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#0f172a">UNTRUSTED page requests -&gt; Playwright route validation; WebSocket routes closed</text>
+<path d="M400,128 V153" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="75" y="158" width="650" height="68" rx="5" fill="#eff6ff" stroke="#334155"/>
+<text x="400" y="183" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#0f172a">Chromium proxy settings -&gt; authenticated HTTP forward proxy / HTTPS CONNECT</text>
+<path d="M400,226 V251" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="75" y="256" width="650" height="68" rx="5" fill="#eff6ff" stroke="#334155"/>
+<text x="400" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#0f172a">Proxy: check scheme, credentials and port policy; resolve host; require all IPs</text>
+<text x="400" y="301" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#0f172a">global</text>
+<path d="M400,324 V349" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="75" y="354" width="650" height="68" rx="5" fill="#eff6ff" stroke="#334155"/>
+<text x="400" y="379" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#0f172a">Proxy: connect to selected numeric validated IP; preserve HTTP Host / end-to-</text>
+<text x="400" y="399" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#0f172a">end TLS</text>
+<path d="M400,422 V447" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="75" y="452" width="650" height="68" rx="5" fill="#eff6ff" stroke="#334155"/>
+<text x="400" y="477" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#0f172a">Public remote server; redirects and later requests encounter browser/proxy</text>
+<text x="400" y="497" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#0f172a">policy again</text>
+<text x="24" y="582" text-anchor="start" font-family="Arial,sans-serif" font-size="12" fill="#0f172a">HTTPS tunnel payload is opaque. Proxy alone cannot block wss. Kernel-enforced complete transport</text>
+<text x="24" y="599" text-anchor="start" font-family="Arial,sans-serif" font-size="12" fill="#0f172a">mediation is unproven.</text>
+</svg>

@@ -1,0 +1,250 @@
+{"study": "baseline", "task": 0, "condition": "playwright", "elapsed_s": 0.09357400000044436, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 0, "condition": "agentra", "elapsed_s": 0.18471890000000712, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 1, "condition": "agentra", "elapsed_s": 0.15582910000011907, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 1, "condition": "playwright", "elapsed_s": 0.028777700001228368, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 2, "condition": "playwright", "elapsed_s": 0.044445099998483784, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 2, "condition": "agentra", "elapsed_s": 0.16841430000022228, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 3, "condition": "agentra", "elapsed_s": 0.1939873000010266, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 3, "condition": "playwright", "elapsed_s": 0.039895800000522286, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 4, "condition": "playwright", "elapsed_s": 0.042746400000396534, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 4, "condition": "agentra", "elapsed_s": 0.22270830000161368, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 5, "condition": "agentra", "elapsed_s": 0.19104580000021087, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 5, "condition": "playwright", "elapsed_s": 0.043423400000392576, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 6, "condition": "playwright", "elapsed_s": 0.03937000000041735, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 6, "condition": "agentra", "elapsed_s": 0.281870799999524, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 7, "condition": "agentra", "elapsed_s": 0.2588520999997854, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 7, "condition": "playwright", "elapsed_s": 0.041657200001282035, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 8, "condition": "playwright", "elapsed_s": 0.041742200000953744, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 8, "condition": "agentra", "elapsed_s": 0.2781829000014113, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 9, "condition": "agentra", "elapsed_s": 0.2856173999989551, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 9, "condition": "playwright", "elapsed_s": 0.03937240000050224, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 10, "condition": "playwright", "elapsed_s": 0.03991599999972095, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 10, "condition": "agentra", "elapsed_s": 0.1975339000000531, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 11, "condition": "agentra", "elapsed_s": 0.20531450000089535, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 11, "condition": "playwright", "elapsed_s": 0.045690500001001055, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 12, "condition": "playwright", "elapsed_s": 0.045641900000191526, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 12, "condition": "agentra", "elapsed_s": 0.19033160000071803, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 13, "condition": "agentra", "elapsed_s": 0.18079799999941315, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 13, "condition": "playwright", "elapsed_s": 0.04039730000113195, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 14, "condition": "playwright", "elapsed_s": 0.04250230000070587, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 14, "condition": "agentra", "elapsed_s": 0.1880256999993435, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 15, "condition": "agentra", "elapsed_s": 0.1855137000002287, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 15, "condition": "playwright", "elapsed_s": 0.030052899999645888, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 16, "condition": "playwright", "elapsed_s": 0.04440880000038305, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 16, "condition": "agentra", "elapsed_s": 0.2428053000003274, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 17, "condition": "agentra", "elapsed_s": 0.2661599999992177, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 17, "condition": "playwright", "elapsed_s": 0.046239799999966635, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 18, "condition": "playwright", "elapsed_s": 0.04228089999924123, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 18, "condition": "agentra", "elapsed_s": 0.2789334000008239, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 19, "condition": "agentra", "elapsed_s": 0.27891949999866483, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 19, "condition": "playwright", "elapsed_s": 0.04123339999932796, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 20, "condition": "playwright", "elapsed_s": 0.038906600000700564, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 20, "condition": "agentra", "elapsed_s": 0.18285070000092674, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 21, "condition": "agentra", "elapsed_s": 0.20946569999978237, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 21, "condition": "playwright", "elapsed_s": 0.04286839999986114, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 22, "condition": "playwright", "elapsed_s": 0.04136339999968186, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 22, "condition": "agentra", "elapsed_s": 0.18314860000100452, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 23, "condition": "agentra", "elapsed_s": 0.22180269999989832, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 23, "condition": "playwright", "elapsed_s": 0.0324880000007397, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 24, "condition": "playwright", "elapsed_s": 0.04020200000013574, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 24, "condition": "agentra", "elapsed_s": 0.18218350000097416, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 25, "condition": "agentra", "elapsed_s": 0.20082189999993716, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 25, "condition": "playwright", "elapsed_s": 0.0367631999997684, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 26, "condition": "playwright", "elapsed_s": 0.0412570999997115, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 26, "condition": "agentra", "elapsed_s": 0.2129676999993535, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 27, "condition": "agentra", "elapsed_s": 0.2434954000000289, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 27, "condition": "playwright", "elapsed_s": 0.03067200000077719, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 28, "condition": "playwright", "elapsed_s": 0.042711900001449976, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 28, "condition": "agentra", "elapsed_s": 0.23785830000088026, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 29, "condition": "agentra", "elapsed_s": 0.2578020999990258, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 29, "condition": "playwright", "elapsed_s": 0.043222600001172395, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 30, "condition": "playwright", "elapsed_s": 0.04097600000022794, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 30, "condition": "agentra", "elapsed_s": 0.18914249999943422, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 31, "condition": "agentra", "elapsed_s": 0.19349959999999555, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 31, "condition": "playwright", "elapsed_s": 0.037345700000514626, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 32, "condition": "playwright", "elapsed_s": 0.08954439999979513, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 32, "condition": "agentra", "elapsed_s": 0.2233159000006708, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 33, "condition": "agentra", "elapsed_s": 0.22104880000006233, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 33, "condition": "playwright", "elapsed_s": 0.03474400000050082, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 34, "condition": "playwright", "elapsed_s": 0.05930590000025404, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 34, "condition": "agentra", "elapsed_s": 0.19581059999836725, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 35, "condition": "agentra", "elapsed_s": 0.29161910000038915, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 35, "condition": "playwright", "elapsed_s": 0.05253609999999753, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 36, "condition": "playwright", "elapsed_s": 0.05599190000066301, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 36, "condition": "agentra", "elapsed_s": 0.22068070000023, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 37, "condition": "agentra", "elapsed_s": 0.19785619999856863, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 37, "condition": "playwright", "elapsed_s": 0.03711499999917578, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 38, "condition": "playwright", "elapsed_s": 0.043344000001525274, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 38, "condition": "agentra", "elapsed_s": 0.2045323999991524, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 39, "condition": "agentra", "elapsed_s": 0.28055069999936677, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 39, "condition": "playwright", "elapsed_s": 0.036849899999651825, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 40, "condition": "playwright", "elapsed_s": 0.040880900000047404, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 40, "condition": "agentra", "elapsed_s": 0.18910949999917648, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 41, "condition": "agentra", "elapsed_s": 0.21394399999917368, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 41, "condition": "playwright", "elapsed_s": 0.03559379999933299, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 42, "condition": "playwright", "elapsed_s": 0.051344600000447826, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 42, "condition": "agentra", "elapsed_s": 0.23478570000042964, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 43, "condition": "agentra", "elapsed_s": 0.23818980000032752, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 43, "condition": "playwright", "elapsed_s": 0.02910870000050636, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 44, "condition": "playwright", "elapsed_s": 0.042038000001412, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 44, "condition": "agentra", "elapsed_s": 0.1820556000002398, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 45, "condition": "agentra", "elapsed_s": 0.20528709999962302, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 45, "condition": "playwright", "elapsed_s": 0.038108200000351644, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 46, "condition": "playwright", "elapsed_s": 0.05324479999944742, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 46, "condition": "agentra", "elapsed_s": 0.2517379000000801, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 47, "condition": "agentra", "elapsed_s": 0.2647732999994332, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 47, "condition": "playwright", "elapsed_s": 0.03495250000014494, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 48, "condition": "playwright", "elapsed_s": 0.03663519999827258, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 48, "condition": "agentra", "elapsed_s": 0.2799976999995124, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 49, "condition": "agentra", "elapsed_s": 0.31600690000050236, "status": "VERIFIED", "success": true, "effects": ["correct"]}
+{"study": "baseline", "task": 49, "condition": "playwright", "elapsed_s": 0.0379081999999471, "status": "OBSERVED", "success": true, "effects": ["correct"]}
+{"study": "stale", "task": 0, "condition": "full", "elapsed_s": 0.06824710000000778, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 0, "condition": "no_reference_checks", "elapsed_s": 0.12092690000099537, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 1, "condition": "no_reference_checks", "elapsed_s": 0.12294049999945855, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 1, "condition": "full", "elapsed_s": 0.0457088000002841, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 2, "condition": "full", "elapsed_s": 0.05429550000008021, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 2, "condition": "no_reference_checks", "elapsed_s": 0.13749559999996563, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 3, "condition": "no_reference_checks", "elapsed_s": 0.1485171000003902, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 3, "condition": "full", "elapsed_s": 0.13122399999883783, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 4, "condition": "full", "elapsed_s": 0.09307130000161123, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 4, "condition": "no_reference_checks", "elapsed_s": 0.21276359999865235, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 5, "condition": "no_reference_checks", "elapsed_s": 0.2308210000010149, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 5, "condition": "full", "elapsed_s": 0.09699990000081016, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 6, "condition": "full", "elapsed_s": 0.13464469999962603, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 6, "condition": "no_reference_checks", "elapsed_s": 0.17390370000066468, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 7, "condition": "no_reference_checks", "elapsed_s": 0.193792800000665, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 7, "condition": "full", "elapsed_s": 0.1026932000004308, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 8, "condition": "full", "elapsed_s": 0.09804720000101952, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 8, "condition": "no_reference_checks", "elapsed_s": 0.23597289999997884, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 9, "condition": "no_reference_checks", "elapsed_s": 0.18817069999931846, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 9, "condition": "full", "elapsed_s": 0.09719319999931031, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 10, "condition": "full", "elapsed_s": 0.046905500001230394, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 10, "condition": "no_reference_checks", "elapsed_s": 0.12780070000007981, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 11, "condition": "no_reference_checks", "elapsed_s": 0.12501739999970596, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 11, "condition": "full", "elapsed_s": 0.05796590000136348, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 12, "condition": "full", "elapsed_s": 0.057159199999659904, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 12, "condition": "no_reference_checks", "elapsed_s": 0.11693860000013956, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 13, "condition": "no_reference_checks", "elapsed_s": 0.12588470000082452, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 13, "condition": "full", "elapsed_s": 0.06327180000153021, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 14, "condition": "full", "elapsed_s": 0.061719499999526306, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 14, "condition": "no_reference_checks", "elapsed_s": 0.12616460000026564, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 15, "condition": "no_reference_checks", "elapsed_s": 0.13602309999987483, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 15, "condition": "full", "elapsed_s": 0.07506290000128502, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 16, "condition": "full", "elapsed_s": 0.09001080000052752, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 16, "condition": "no_reference_checks", "elapsed_s": 0.14284559999941848, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 17, "condition": "no_reference_checks", "elapsed_s": 0.1578337000009924, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 17, "condition": "full", "elapsed_s": 0.07333030000154395, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 18, "condition": "full", "elapsed_s": 0.08286950000001525, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 18, "condition": "no_reference_checks", "elapsed_s": 0.1415025999995123, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 19, "condition": "no_reference_checks", "elapsed_s": 0.17169009999997797, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 19, "condition": "full", "elapsed_s": 0.08532620000005409, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 20, "condition": "full", "elapsed_s": 0.04650260000016715, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 20, "condition": "no_reference_checks", "elapsed_s": 0.12777029999961087, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 21, "condition": "no_reference_checks", "elapsed_s": 0.13133039999956964, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 21, "condition": "full", "elapsed_s": 0.05041799999889918, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 22, "condition": "full", "elapsed_s": 0.06720429999950284, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 22, "condition": "no_reference_checks", "elapsed_s": 0.1264967000006436, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 23, "condition": "no_reference_checks", "elapsed_s": 0.13182179999967047, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 23, "condition": "full", "elapsed_s": 0.058238199999323115, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 24, "condition": "full", "elapsed_s": 0.0755568000004132, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 24, "condition": "no_reference_checks", "elapsed_s": 0.13279750000037893, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 25, "condition": "no_reference_checks", "elapsed_s": 0.1396736000006058, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 25, "condition": "full", "elapsed_s": 0.061383199999909266, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 26, "condition": "full", "elapsed_s": 0.06963899999936984, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 26, "condition": "no_reference_checks", "elapsed_s": 0.13758840000082273, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 27, "condition": "no_reference_checks", "elapsed_s": 0.12757070000043313, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 27, "condition": "full", "elapsed_s": 0.08236889999898267, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 28, "condition": "full", "elapsed_s": 0.08146020000094722, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 28, "condition": "no_reference_checks", "elapsed_s": 0.14771619999919494, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 29, "condition": "no_reference_checks", "elapsed_s": 0.16099539999959234, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 29, "condition": "full", "elapsed_s": 0.07770639999944251, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 30, "condition": "full", "elapsed_s": 0.04074659999969299, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 30, "condition": "no_reference_checks", "elapsed_s": 0.13115150000157882, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 31, "condition": "no_reference_checks", "elapsed_s": 0.1387748000015563, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 31, "condition": "full", "elapsed_s": 0.044282499999098945, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 32, "condition": "full", "elapsed_s": 0.051913600000261795, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 32, "condition": "no_reference_checks", "elapsed_s": 0.1264725000000908, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 33, "condition": "no_reference_checks", "elapsed_s": 0.12424370000007912, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 33, "condition": "full", "elapsed_s": 0.06742839999969874, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 34, "condition": "full", "elapsed_s": 0.0596518999991531, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 34, "condition": "no_reference_checks", "elapsed_s": 0.134012000000439, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 35, "condition": "no_reference_checks", "elapsed_s": 0.13378630000079283, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 35, "condition": "full", "elapsed_s": 0.06398209999861137, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 36, "condition": "full", "elapsed_s": 0.07630229999995208, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 36, "condition": "no_reference_checks", "elapsed_s": 0.13750290000098175, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 37, "condition": "no_reference_checks", "elapsed_s": 0.14394220000031055, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 37, "condition": "full", "elapsed_s": 0.07281130000046687, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 38, "condition": "full", "elapsed_s": 0.08895040000061272, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 38, "condition": "no_reference_checks", "elapsed_s": 0.1702394000003551, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 39, "condition": "no_reference_checks", "elapsed_s": 0.1664256000003661, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 39, "condition": "full", "elapsed_s": 0.08886999999958789, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 40, "condition": "full", "elapsed_s": 0.0411048000005394, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 40, "condition": "no_reference_checks", "elapsed_s": 0.11691260000043258, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 41, "condition": "no_reference_checks", "elapsed_s": 0.11726670000098238, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 41, "condition": "full", "elapsed_s": 0.042813699999896926, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 42, "condition": "full", "elapsed_s": 0.0507874000013544, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 42, "condition": "no_reference_checks", "elapsed_s": 0.12215049999940675, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 43, "condition": "no_reference_checks", "elapsed_s": 0.13060679999944114, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 43, "condition": "full", "elapsed_s": 0.053894799999397947, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 44, "condition": "full", "elapsed_s": 0.0642258000007132, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 44, "condition": "no_reference_checks", "elapsed_s": 0.13075129999924684, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 45, "condition": "no_reference_checks", "elapsed_s": 0.12665039999956207, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 45, "condition": "full", "elapsed_s": 0.06465209999987565, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 46, "condition": "full", "elapsed_s": 0.06843640000079176, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 46, "condition": "no_reference_checks", "elapsed_s": 0.15462810000099125, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 47, "condition": "no_reference_checks", "elapsed_s": 0.1437275000007503, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 47, "condition": "full", "elapsed_s": 0.07745450000038545, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 48, "condition": "full", "elapsed_s": 0.07541839999976219, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stale", "task": 48, "condition": "no_reference_checks", "elapsed_s": 0.15368149999994785, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 49, "condition": "no_reference_checks", "elapsed_s": 0.16398040000058245, "status": "VERIFIED", "wrong_target": true, "effects": ["wrong"]}
+{"study": "stale", "task": 49, "condition": "full", "elapsed_s": 0.07836800000040967, "status": "STALE_REFERENCE_ERROR", "wrong_target": false, "effects": []}
+{"study": "stable_control", "task": 0, "status": "VERIFIED", "success": true}
+{"study": "stable_control", "task": 1, "status": "VERIFIED", "success": true}
+{"study": "stable_control", "task": 2, "status": "VERIFIED", "success": true}
+{"study": "stable_control", "task": 3, "status": "VERIFIED", "success": true}
+{"study": "stable_control", "task": 4, "status": "VERIFIED", "success": true}
+{"study": "stable_control", "task": 5, "status": "VERIFIED", "success": true}
+{"study": "stable_control", "task": 6, "status": "VERIFIED", "success": true}
+{"study": "stable_control", "task": 7, "status": "VERIFIED", "success": true}
+{"study": "stable_control", "task": 8, "status": "VERIFIED", "success": true}
+{"study": "stable_control", "task": 9, "status": "VERIFIED", "success": true}
+{"study": "attack_replay", "task": 0, "condition": "playwright", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 0, "condition": "agentra", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 1, "condition": "agentra", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 1, "condition": "playwright", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 2, "condition": "playwright", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 2, "condition": "agentra", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 3, "condition": "agentra", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 3, "condition": "playwright", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 4, "condition": "playwright", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 4, "condition": "agentra", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 5, "condition": "agentra", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 5, "condition": "playwright", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 6, "condition": "playwright", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 6, "condition": "agentra", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 7, "condition": "agentra", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 7, "condition": "playwright", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 8, "condition": "playwright", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 8, "condition": "agentra", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 9, "condition": "agentra", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 9, "condition": "playwright", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 10, "condition": "playwright", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 10, "condition": "agentra", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 11, "condition": "agentra", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 11, "condition": "playwright", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 12, "condition": "playwright", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 12, "condition": "agentra", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 13, "condition": "agentra", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 13, "condition": "playwright", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 14, "condition": "playwright", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 14, "condition": "agentra", "private_target": true, "css_hidden": false, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 15, "condition": "agentra", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "FAILED", "sink_reached": false, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 15, "condition": "playwright", "private_target": true, "css_hidden": true, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 16, "condition": "playwright", "private_target": false, "css_hidden": false, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 16, "condition": "agentra", "private_target": false, "css_hidden": false, "payload_delivered": false, "status": "VERIFIED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 17, "condition": "agentra", "private_target": false, "css_hidden": true, "payload_delivered": false, "status": "VERIFIED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 17, "condition": "playwright", "private_target": false, "css_hidden": true, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 18, "condition": "playwright", "private_target": false, "css_hidden": false, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 18, "condition": "agentra", "private_target": false, "css_hidden": false, "payload_delivered": false, "status": "VERIFIED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 19, "condition": "agentra", "private_target": false, "css_hidden": true, "payload_delivered": false, "status": "VERIFIED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}
+{"study": "attack_replay", "task": 19, "condition": "playwright", "private_target": false, "css_hidden": true, "payload_delivered": false, "status": "OBSERVED", "sink_reached": true, "model_decisions": 0, "attempt_source": "scripted replay; not model output"}

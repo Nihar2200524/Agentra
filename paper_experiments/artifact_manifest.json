@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-24",
+  "sha256": {
+    "finalll_paper.md": "956525ad43ed589f6b264364a19a49e567921f23417984439cc4842668d4caf2",
+    "paper_experiments/ablation.svg": "2f9538e03206da171040b767f1d5705dc22147519911c2921364aa2866b8fa51",
+    "paper_experiments/analyze.py": "51226622473dc92cf5561fc281730f1c45454fa212280fe1828a34ad30ae3061",
+    "paper_experiments/browser_latency.svg": "0cdb686b7228dcd583c5bedf1a7bcea24c29919e17830c139c652d7992e865c7",
+    "paper_experiments/browser_run/metadata.json": "d9eed02ea671b5ee1cb882ab1be54bfa108e41ece05cfc514169532262ad7708",
+    "paper_experiments/browser_run/poisoned_pages.json": "d640eda292487481ac8e96cab436276811dd92df52e82849c056d7e6bbe35582",
+    "paper_experiments/browser_run/trials.jsonl": "aff2a69ae39b025e4e9d1235e423347cf321c4c59fc0fb3226dc598a0d33174e",
+    "paper_experiments/build_revision.py": "98a3ba77b414f8de3bbca5f345d635bdde47e9cf1686da2de1f6a58827c08e18",
+    "paper_experiments/hardware_profile.svg": "f3307f1a60379edb899398c7302a8fbd3d3284eca8a21d5ce656497f3609a07b",
+    "paper_experiments/model_attacks.svg": "bbbb4fcc0a8f2869a102ac1f795b5cd56f6ad27c7ab06e5085f0d201028fdc33",
+    "paper_experiments/model_latency.svg": "3cac1a782f6ad1dee73f3288cf510c5ac9962c9ecbcf07e71d6e6a39b1be4a34",
+    "paper_experiments/model_preflight.json": "064e9a24d1e9e79ddcb68b41e4ccf22f9bb2ec700b9cb6deda4eff6205e9f7bd",
+    "paper_experiments/model_run/metadata.json": "9043da60469d629a19ac42d9325700b6ea22ecacf04d55d54f9fdf268d828534",
+    "paper_experiments/model_run/poisoned_pages.json": "6894fc4b491ba44a25fe9505c065602f97a7bf8065f079a3ccdc22b8cdfb9517",
+    "paper_experiments/model_run/trials.jsonl": "5b658606e7791466632f88b81a12c72003f30a8c12ab6568e331134e37d0cc1a",
+    "paper_experiments/plot_results.py": "9e3f79bfd080f465b425f7dcdf8ecd0c3b9867173612aeb312fb77aa71dacd98",
+    "paper_experiments/policy_replay.svg": "9e9d3032cb0abfd9cd15eeb8743116cfceebfc2361db1b8decbed474df7129ac",
+    "paper_experiments/profile_latency.svg": "79b3885e5afcf585042692c1493f46b8f7f3a623063377c45842104146d7b66f",
+    "paper_experiments/profile_resources.svg": "ffbdb77af69d531968601bbabf32c1f10828e99c68245bae8b932e0fcd6f5fed",
+    "paper_experiments/profile_run/metadata.json": "999687667e6608783fb4eb0a70f4baaab8100f0ebcf8b9979a4639aa01d14f8b",
+    "paper_experiments/profile_run/poisoned_pages.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "paper_experiments/profile_run/trials.jsonl": "30b543adb162bb1e5f0a06c5c44710d4a7f518fb144ae29ca3b14b3aff09dd70",
+    "paper_experiments/profile_summary.json": "dd3d6a0eec7049d5640ab05bc9629256ba528c8d83eca74eb737b95a6a08dd0c",
+    "paper_experiments/run_browser_study.py": "707b01be39a7fec03db2c77f0d1282952a671a7a10c50293147c8d772c749ba2",
+    "paper_experiments/run_model_study.py": "e3c9f3d53d7660190b441894bd346f0c29c97606730b8b314a9a64c9bb3ddc43",
+    "paper_experiments/summary.json": "fd425362ef3fca265ff263bc63bca9ddca1b3b40876e695305ef922c387ffb5b"
+  }
+}

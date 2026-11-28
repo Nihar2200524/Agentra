@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="725" viewBox="0 0 880 725" role="img"><title>8. Action execution sequence</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#0f172a">8. Action execution sequence</text>
+<text x="70.0" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Client</text>
+<path d="M70.0,85 V665" stroke="#94a3b8" stroke-dasharray="5 5"/>
+<text x="255.0" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">API/cache</text>
+<path d="M255.0,85 V665" stroke="#94a3b8" stroke-dasharray="5 5"/>
+<text x="440.0" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Approver</text>
+<path d="M440.0,85 V665" stroke="#94a3b8" stroke-dasharray="5 5"/>
+<text x="625.0" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Dispatcher</text>
+<path d="M625.0,85 V665" stroke="#94a3b8" stroke-dasharray="5 5"/>
+<text x="810.0" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Browser</text>
+<path d="M810.0,85 V665" stroke="#94a3b8" stroke-dasharray="5 5"/>
+<path d="M70.0,120 H255.0" stroke="#334155" marker-end="url(#arrow)"/>
+<text x="162.5" y="110" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Propose typed action + key</text>
+<path d="M255.0,177 H625.0" stroke="#334155" marker-end="url(#arrow)"/>
+<text x="440.0" y="167" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Locked cache miss; validate proposal</text>
+<path d="M625.0,234 H255.0" stroke="#334155" marker-end="url(#arrow)"/>
+<text x="440.0" y="224" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Store pending proposal</text>
+<path d="M255.0,291 H70.0" stroke="#334155" marker-end="url(#arrow)"/>
+<text x="162.5" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">AUTHORIZATION_REQUIRED</text>
+<path d="M440.0,348 H255.0" stroke="#334155" marker-end="url(#arrow)"/>
+<text x="347.5" y="338" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Review and authorize exact proposal</text>
+<path d="M255.0,405 H625.0" stroke="#334155" marker-end="url(#arrow)"/>
+<text x="440.0" y="395" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Consume proposal; reserve unknown receipt; dispatch</text>
+<path d="M625.0,462 H810.0" stroke="#334155" marker-end="url(#arrow)"/>
+<text x="717.5" y="452" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Revalidate; check precondition; execute</text>
+<path d="M810.0,519 H625.0" stroke="#334155" marker-end="url(#arrow)"/>
+<text x="717.5" y="509" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Observe postcondition or failure</text>
+<path d="M625.0,576 H255.0" stroke="#334155" marker-end="url(#arrow)"/>
+<text x="440.0" y="566" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Final receipt if dispatch returns</text>
+<path d="M255.0,633 H440.0" stroke="#334155" marker-end="url(#arrow)"/>
+<text x="347.5" y="623" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Return result; update cached receipt</text>
+<text x="20" y="705" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Request-body limiting precedes parsing. Cancellation can leave the pessimistic unknown-outcome receipt.</text>
+</svg>

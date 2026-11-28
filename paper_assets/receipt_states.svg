@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="700" viewBox="0 0 880 700" role="img"><title>9. Receipt outcome state machine</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#0f172a">9. Receipt outcome state machine</text>
+<path d="M440.0,130 V170.0 H440.0 V210" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="446.0" y="163.0" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">approve</text>
+<path d="M440.0,280 V337.5 H140.0 V395" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M440.0,280 V337.5 H440.0 V395" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M440.0,280 V337.5 H740.0 V395" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M140.0,465 V512.5 H440.0 V560" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M440.0,465 V512.5 H440.0 V560" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M740.0,465 V512.5 H440.0 V560" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="300" y="70" width="280" height="60" rx="5" fill="white" stroke="#334155"/>
+<text x="440.0" y="105.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">AUTHORIZATION_REQUIRED</text>
+<rect x="300" y="210" width="280" height="70" rx="5" fill="white" stroke="#334155"/>
+<text x="440.0" y="241.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Internal execution reservation:</text>
+<text x="440.0" y="259.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">FAILED + unknown outcome</text>
+<rect x="20" y="395" width="240" height="70" rx="5" fill="white" stroke="#334155"/>
+<text x="140.0" y="426.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">VERIFIED: browser checks</text>
+<text x="140.0" y="444.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">succeeded</text>
+<rect x="320" y="395" width="240" height="70" rx="5" fill="white" stroke="#334155"/>
+<text x="440.0" y="426.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">TIMEOUT / FAILED: effects may</text>
+<text x="440.0" y="444.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">have occurred</text>
+<rect x="620" y="395" width="240" height="70" rx="5" fill="white" stroke="#334155"/>
+<text x="740.0" y="426.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">STALE_REFERENCE_ERROR /</text>
+<text x="740.0" y="444.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">HUMAN_REQUIRED / BLOCKED</text>
+<rect x="300" y="560" width="280" height="60" rx="5" fill="white" stroke="#334155"/>
+<text x="440.0" y="586.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">Store receipt; same keyed request</text>
+<text x="440.0" y="604.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#0f172a">returns cached result</text>
+<text x="20" y="664" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">Simplified authorized branch. Proposal validation can fail earlier. FAILED also encodes pre-execution</text>
+<text x="20" y="680" text-anchor="start" font-family="Arial,sans-serif" font-size="11" fill="#0f172a">failures.</text>
+</svg>
