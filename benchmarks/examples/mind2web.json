@@ -1,0 +1,9 @@
+{
+  "suite": "mind2web",
+  "dataset": "benchmark-data/test_task",
+  "task_ids": ["REPLACE_WITH_ANNOTATION_ID"],
+  "model": "qwen3.5:latest",
+  "model_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+  "ollama_url": "http://127.0.0.1:11434",
+  "max_chars": 12000
+}

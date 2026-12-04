@@ -42,6 +42,12 @@ class EgressProxy:
                 continue
         raise OSError("Upstream unavailable")
 
+    def allowed_port(self, scheme: str, port: int) -> bool:
+        return port == (443 if scheme == 'https' else 80)
+
+    def allowed_destination(self, scheme: str, host: str, port: int) -> bool:
+        return self.allowed_port(scheme, port)
+
     async def pipe(self, reader: asyncio.StreamReader, writer: asyncio.StreamWriter) -> None:
         while chunk := await reader.read(65536):
             writer.write(chunk)
@@ -74,14 +80,14 @@ class EgressProxy:
                 if not parsed.hostname or parsed.username or parsed.password or parsed.fragment:
                     raise ValueError("Invalid destination")
                 if method == "CONNECT":
-                    if parsed.path or parsed.query or parsed.port != 443:
+                    if parsed.path or parsed.query or not parsed.port or not self.allowed_destination('https', parsed.hostname, parsed.port):
                         raise ValueError("CONNECT requires HTTPS port")
-                    port = 443
+                    port = parsed.port
                 else:
                     if parsed.scheme != "http" or method not in {"GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"}:
                         raise ValueError("Unsupported proxy request")
                     port = parsed.port or 80
-                    if port != 80:
+                    if not self.allowed_destination('http', parsed.hostname, port):
                         raise ValueError("Invalid HTTP port")
                 remote_reader, upstream = await self.connect(parsed.hostname, port)
                 if method == "CONNECT":

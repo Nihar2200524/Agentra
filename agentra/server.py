@@ -17,7 +17,7 @@ from .session_manager import Session, SessionManager, SessionUnavailable
 from .state_engine import capture, extract, inspect_node
 from .action_dispatcher import dispatch
 from .page_reader import read_page
-from .research import ResearchRunner, ResearchRequest
+from .research import ResearchRunner, ResearchRequest, TaskDecision
 
 manager = SessionManager()
 research = ResearchRunner(manager)
@@ -90,6 +90,20 @@ async def task_status(task_id: str, owner: str = Depends(tenant)) -> JSONRespons
     if not job or job.owner != owner:
         raise HTTPException(404, "Task not found")
     return JSONResponse(job.public(), headers={"Cache-Control": "no-store"})
+
+
+@app.post("/tasks/{task_id}/decision")
+async def task_decision(task_id: str, body: TaskDecision, owner: str = Depends(tenant)) -> dict[str, str]:
+    job = research.jobs.get(task_id)
+    if not job or job.owner != owner:
+        raise HTTPException(404, "Task not found")
+    try:
+        research.decide(job, body)
+    except PermissionError as exc:
+        raise HTTPException(403, str(exc)) from exc
+    except ValueError as exc:
+        raise HTTPException(409, str(exc)) from exc
+    return {"status": "DECISION_RECORDED"}
 
 
 @app.delete("/tasks/{task_id}", status_code=204)

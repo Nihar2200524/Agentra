@@ -12,3 +12,7 @@ release/
 agentra-ollama.tar
 
 *.log
+profile-*/
+.venv-benchmark*/
+benchmark-runs/
+benchmark-data/

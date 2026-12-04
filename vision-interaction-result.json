@@ -1,0 +1,194 @@
+{
+  "expected_code": "8965",
+  "entered_code": "8965",
+  "status": "ANSWER_READY",
+  "completed": true,
+  "effect": "Visual code accepted successfully",
+  "elapsed_seconds": 308.8421823000008,
+  "decisions": [
+    {
+      "seconds": 114.53435979999995,
+      "images_delivered": 0,
+      "tool_calls": [
+        {
+          "id": "call_pf2n0fmp",
+          "function": {
+            "index": 0,
+            "name": "get_screenshot",
+            "arguments": {}
+          }
+        }
+      ],
+      "content": "I need to get a screenshot to read the four digits in the canvas, then type them into Code and click Check. Let me start by getting the screenshot."
+    },
+    {
+      "seconds": 105.3584981999993,
+      "images_delivered": 1,
+      "tool_calls": [
+        {
+          "id": "call_j3xcsgci",
+          "function": {
+            "index": 0,
+            "name": "type",
+            "arguments": {
+              "scoped_ref": "snap_1::tab_0::frame_0::@e2",
+              "text": "8965"
+            }
+          }
+        }
+      ],
+      "content": "The digits displayed in the canvas are 8965. I will now type these digits into the Code field using the scoped reference `snap_1::tab_0::frame_0::@e2`."
+    },
+    {
+      "seconds": 45.809628999999404,
+      "images_delivered": 0,
+      "tool_calls": [
+        {
+          "id": "call_yby3c2bw",
+          "function": {
+            "index": 0,
+            "name": "click",
+            "arguments": {
+              "scoped_ref": "snap_2::tab_0::frame_0::@e1",
+              "postcondition": {
+                "kind": "text",
+                "selector": "output",
+                "value": "Visual code accepted successfully"
+              }
+            }
+          }
+        }
+      ],
+      "content": ""
+    },
+    {
+      "seconds": 40.09766409999975,
+      "images_delivered": 0,
+      "tool_calls": [
+        {
+          "id": "call_hss5n7qo",
+          "function": {
+            "index": 0,
+            "name": "finish",
+            "arguments": {
+              "answer": "Visual code accepted successfully",
+              "completed": true,
+              "evidence": [
+                {
+                  "quote": "Visual code accepted successfully",
+                  "url": "https://demo.example/vision"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "content": ""
+    }
+  ],
+  "approvals": [
+    {
+      "kind": "TYPE",
+      "approved": true
+    },
+    {
+      "kind": "CLICK",
+      "approved": true
+    }
+  ],
+  "events": [
+    {
+      "time": "2026-11-29T06:30:51.926410+00:00",
+      "detail": "Browser ready; asking Qwen for the next step"
+    },
+    {
+      "time": "2026-11-29T06:30:51.926468+00:00",
+      "detail": "Qwen deciding step 1/12"
+    },
+    {
+      "time": "2026-11-29T06:32:46.462778+00:00",
+      "detail": "Qwen response: 114.5s"
+    },
+    {
+      "time": "2026-11-29T06:32:47.427389+00:00",
+      "detail": "get_screenshot: 1.0s"
+    },
+    {
+      "time": "2026-11-29T06:32:47.427700+00:00",
+      "detail": "Qwen deciding step 2/12"
+    },
+    {
+      "time": "2026-11-29T06:34:32.786726+00:00",
+      "detail": "Qwen response: 105.4s"
+    },
+    {
+      "time": "2026-11-29T06:34:32.854468+00:00",
+      "detail": "Review the proposed type action before execution"
+    },
+    {
+      "time": "2026-11-29T06:34:33.353662+00:00",
+      "detail": "type: 0.6s"
+    },
+    {
+      "time": "2026-11-29T06:34:33.353770+00:00",
+      "detail": "Qwen deciding step 3/12"
+    },
+    {
+      "time": "2026-11-29T06:35:19.163512+00:00",
+      "detail": "Qwen response: 45.8s"
+    },
+    {
+      "time": "2026-11-29T06:35:19.174010+00:00",
+      "detail": "Review the proposed click action before execution"
+    },
+    {
+      "time": "2026-11-29T06:35:19.557167+00:00",
+      "detail": "click: 0.4s"
+    },
+    {
+      "time": "2026-11-29T06:35:19.557254+00:00",
+      "detail": "Qwen deciding step 4/12"
+    },
+    {
+      "time": "2026-11-29T06:35:59.655625+00:00",
+      "detail": "Qwen response: 40.1s"
+    },
+    {
+      "time": "2026-11-29T06:35:59.656567+00:00",
+      "detail": "Answer ready for review"
+    },
+    {
+      "time": "2026-11-29T06:35:59.656628+00:00",
+      "detail": "finish: 0.0s"
+    }
+  ],
+  "ollama_version": {
+    "version": "0.40.18"
+  },
+  "model": {
+    "name": "qwen3.5:latest",
+    "model": "qwen3.5:latest",
+    "modified_at": "2026-03-20T13:27:24.1035457+05:30",
+    "size": 6594474711,
+    "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "9.7B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 4096,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  }
+}

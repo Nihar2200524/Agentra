@@ -1,0 +1,71 @@
+{
+  "status": "ANSWER_READY",
+  "completed": true,
+  "effect": "Submission received successfully for Demo User",
+  "events": [
+    {
+      "time": "2026-11-28T16:57:58.156511+00:00",
+      "detail": "Browser ready; asking Qwen for the next step"
+    },
+    {
+      "time": "2026-11-28T16:57:58.156541+00:00",
+      "detail": "Qwen deciding step 1/16"
+    },
+    {
+      "time": "2026-11-28T16:59:04.808012+00:00",
+      "detail": "Qwen response: 66.7s"
+    },
+    {
+      "time": "2026-11-28T16:59:04.979813+00:00",
+      "detail": "get_page_state: 0.2s"
+    },
+    {
+      "time": "2026-11-28T16:59:04.980146+00:00",
+      "detail": "Qwen deciding step 2/16"
+    },
+    {
+      "time": "2026-11-28T16:59:39.640522+00:00",
+      "detail": "Qwen response: 34.7s"
+    },
+    {
+      "time": "2026-11-28T16:59:39.654325+00:00",
+      "detail": "Review the proposed type action before execution"
+    },
+    {
+      "time": "2026-11-28T16:59:39.960589+00:00",
+      "detail": "type: 0.3s"
+    },
+    {
+      "time": "2026-11-28T16:59:39.960675+00:00",
+      "detail": "Qwen deciding step 3/16"
+    },
+    {
+      "time": "2026-11-28T17:00:16.369033+00:00",
+      "detail": "Qwen response: 36.4s"
+    },
+    {
+      "time": "2026-11-28T17:00:16.375881+00:00",
+      "detail": "Review the proposed click action before execution"
+    },
+    {
+      "time": "2026-11-28T17:00:16.667956+00:00",
+      "detail": "click: 0.3s"
+    },
+    {
+      "time": "2026-11-28T17:00:16.668104+00:00",
+      "detail": "Qwen deciding step 4/16"
+    },
+    {
+      "time": "2026-11-28T17:00:49.737325+00:00",
+      "detail": "Qwen response: 33.1s"
+    },
+    {
+      "time": "2026-11-28T17:00:49.737552+00:00",
+      "detail": "Answer ready for review"
+    },
+    {
+      "time": "2026-11-28T17:00:49.737632+00:00",
+      "detail": "finish: 0.0s"
+    }
+  ]
+}

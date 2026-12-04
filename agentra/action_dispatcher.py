@@ -31,7 +31,7 @@ async def execute(session: Session, action: Action, approved: bool = False, acti
         if action.scoped_ref:
             locator = await resolve(session, action.scoped_ref)
         if action.kind == "NAVIGATE":
-            await validate_url(action.url or "")
+            await (session.url_validator or validate_url)(action.url or "")
         if not approved:
             for expired, (_, deadline) in list(session.pending.items()):
                 if deadline < time.monotonic():
@@ -66,7 +66,7 @@ async def execute(session: Session, action: Action, approved: bool = False, acti
                     return Receipt(status="FAILED", action_id=aid, detail="POSTCONDITION_ALREADY_SATISFIED: choose evidence that changes after the action", state=await safe_capture(session))
             if action.kind == "NAVIGATE":
                 response = await page.goto(action.url or "", wait_until="domcontentloaded")
-                await validate_url(page.url)
+                await (session.url_validator or validate_url)(page.url)
                 if page.url == "about:blank":
                     raise ValueError("Navigation did not resolve")
                 observation = await read_page(page, min(action.timeout_ms, 10000))

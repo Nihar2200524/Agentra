@@ -1,0 +1,13 @@
+{
+  "suite": "workarena",
+  "task_ids": ["browsergym/workarena.servicenow.create-incident"],
+  "seeds": [0],
+  "worker_python": ".venv-benchmark/Scripts/python.exe",
+  "approval_mode": "benchmark-preauthorized",
+  "destinations": {"https://YOUR-TEST-INSTANCE.service-now.com": ["192.0.2.1"]},
+  "model": "qwen3.5:latest",
+  "model_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+  "ollama_url": "http://127.0.0.1:11434",
+  "max_steps": 40,
+  "screenshots": false
+}

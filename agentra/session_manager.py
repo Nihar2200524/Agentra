@@ -5,6 +5,7 @@ import uuid
 from dataclasses import dataclass, field
 from contextlib import asynccontextmanager, suppress
 from collections.abc import AsyncIterator
+from collections.abc import Awaitable, Callable
 from typing import Literal
 import psutil  # type: ignore[import-untyped]
 from playwright.async_api import Browser, BrowserContext, Error, Frame, Locator, Page, Playwright, Route, async_playwright
@@ -60,6 +61,7 @@ class Session:
     monitor: asyncio.Task[None] | None = None
     background: set[asyncio.Task[None]] = field(default_factory=set)
     waiting: int = 0
+    url_validator: Callable[[str], Awaitable[None]] | None = None
 
     def mark_crashed(self, browser: Browser, reason: str) -> None:
         if self.lifecycle == "ACTIVE" and self.browser is browser:

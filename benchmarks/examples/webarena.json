@@ -1,0 +1,14 @@
+{
+  "suite": "webarena",
+  "task_ids": ["browsergym/webarena.0"],
+  "seeds": [0],
+  "worker_python": ".venv-benchmark/Scripts/python.exe",
+  "approval_mode": "benchmark-preauthorized",
+  "reset_mode": "manual-fresh-instance",
+  "destinations": {"http://shopping.example.test:7770": ["192.168.1.50"]},
+  "model": "qwen3.5:latest",
+  "model_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+  "ollama_url": "http://127.0.0.1:11434",
+  "max_steps": 40,
+  "screenshots": false
+}
