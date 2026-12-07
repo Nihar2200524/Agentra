@@ -104,6 +104,11 @@ class ResearchJob:
                 'session_id': self.session_id, 'answer': self.answer, 'task_completed': self.completed,
                 'completion_basis': 'model_assessment_with_checked_source_quotes' if self.completed else 'not_completed',
                 'evidence': self.evidence, 'events': self.events, 'pending_action': self.pending_action,
+                'partial_sources': [
+                    {'url': url, 'excerpt': content.strip()[:600]}
+                    for url, content in list(self.sources.items())[-3:] if content.strip()
+                ] if not self.completed and not self.allow_interactions and self.status in {
+                    'INCOMPLETE', 'FAILED', 'CANCELLED', 'TIMEOUT', 'HUMAN_REQUIRED'} else [],
                 'active_tab': self.active_tab, 'metrics': self.metrics}
 
 

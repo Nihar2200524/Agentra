@@ -140,9 +140,11 @@ async def presentation_state(owner: str = Depends(tenant)) -> JSONResponse:
             continue
         receipts = [r for _, r in list(session.results.values())[-30:]]
         sessions.append({"id": session.id, "lifecycle": session.lifecycle,
-                         "busy": session.lock.locked(), "tabs": list(session.pages),
+                         "busy": session.lock.locked(), "tabs": [key for key, page in session.pages.items() if not page.is_closed()],
                          "receipts": [{"id": r.action_id, "status": r.status} for r in receipts]})
-    return JSONResponse({"sessions": sessions}, headers={"Cache-Control": "no-store"})
+    latest = next((job for job in reversed(research.jobs.values()) if job.owner == owner), None)
+    return JSONResponse({"sessions": sessions, "latest_task_id": latest.id if latest else None},
+                        headers={"Cache-Control": "no-store"})
 
 
 @app.get("/sessions/{sid}/preview")
